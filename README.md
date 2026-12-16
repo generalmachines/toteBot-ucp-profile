@@ -2,6 +2,8 @@
 
 This repo holds the public profile that identifies ToteBot when it makes UCP (Universal Commerce Protocol) calls to online stores.
 
-ToteBot is the test agent behind Tote, and it belongs to General Machines.
+ToteBot is the test agent of StoreScore, made by Machine Commerce, part of General Machines.
 
-More about Tote: https://www.machinecommerce.co/products/tote
+More about ToteBot and how to block it: https://tote.machinecommerce.co/totebot
+
+Contact: founders@generalmachines.ai
