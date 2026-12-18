@@ -38,5 +38,15 @@
   },
   "name": "ToteBot",
   "description": "StoreScore's test agent, made by Machine Commerce, part of General Machines. It checks how well AI shopping agents can find, understand and shop a store, when someone asks for a report on StoreScore or when our team checks a store for research. Its UCP calls search and look up products, and may create, update or cancel a cart. It cancels every cart it creates unless the store rate-limits it or the cancel fails; such carts expire on their own. It never creates or completes a checkout, never pays, never creates an account and never sends personal details. More: https://tote.machinecommerce.co/totebot",
-  "contact": "mailto:founders@generalmachines.ai"
+  "contact": "mailto:founders@generalmachines.ai",
+  "keys": [
+    {
+      "kid": "9MxqbjToY2Wr_9QB41tFjNDrk761KN9YFYsm0iTy8sQ",
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "SrGo7WLGPvCNE2-AO-_YOBH3XEzfbUNpnxxVTW-U2jU",
+      "use": "sig",
+      "alg": "EdDSA"
+    }
+  ]
 }
