@@ -47,6 +47,15 @@
       "x": "SrGo7WLGPvCNE2-AO-_YOBH3XEzfbUNpnxxVTW-U2jU",
       "use": "sig",
       "alg": "EdDSA"
+    },
+    {
+      "kid": "3mW-HZGucSbXuByopOHL3zKjRjI0t8kMhEOzbpXMUXg",
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "AlRj5YA1Ztb5qJZX5eqHKb0m3i2b7iIwfanDFqZRUwo",
+      "y": "AgEKrNu4kz3Z5j5aLQFoGuTebWPVA5xHQ2TqN9OYHH0",
+      "use": "sig",
+      "alg": "ES256"
     }
   ]
 }
